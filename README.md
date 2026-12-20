@@ -21,9 +21,9 @@ Welcome to my page! I'm passionate about building and learning across the stack.
 
 ## 🌐 Connect with me
 
-- LinkedIn: _add your link here_
-- Twitter / X: _add your link here_
-- Portfolio: _add your link here_
+- LinkedIn: uploading 
+- Twitter / X : uploading
+- Portfolio: uploading
 
 ## 📊 GitHub Stats
 
