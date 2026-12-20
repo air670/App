@@ -219,7 +219,13 @@ If you like what I build, consider:
 <a href="#"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" /></a>
 <a href="#"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
 </p>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F7FD5,100:86A8E7&height=200&section=header&text=Hi,%20I'm%20Air%20👋&fontSize=50&fontColor=ffffff&animation=fadeIn" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=86A8E7&center=true&vCenter=true&width=600&lines=Builder+%C2%B7+Tinkerer+%C2%B7+Always+learning;Backend+%2B+Frontend+%2B+Everything+in+between;Welcome+to+my+profile!)](https://git.io/typing-svg)
+
+</div>
 ---
 
 <div align="center">
