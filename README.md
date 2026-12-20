@@ -1,4 +1,4 @@
-# App
+# MY INFO
 Nothing much 
 # Hi, I'm Air670 👋
 
