@@ -31,3 +31,54 @@ Welcome to my page! I'm passionate about building and learning across the stack.
 
 ---
 ⭐️ Thanks for stopping by!
+
+<div align="center">
+
+# Hey there, I'm Air 👋
+
+### Builder · Tinkerer · Always learning something new
+
+<img src="https://github-readme-stats.vercel.app/api?username=air670&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=air670&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+
+<br/>
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=air670&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+### 🚀 Tech I work with
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,cpp,java,docker,linux,git,mysql,aws" />
+</p>
+
+---
+
+### 🌐 Find me around the web
+
+<p align="center">
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="#"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+<a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
+</p>
+
+<p align="center"><i>Add your real links above by replacing the # hrefs</i></p>
+
+---
+
+<div align="center">
+
+### 📊 Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=air670&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+<div align="center">
+
+⭐️ Thanks for stopping by — feel free to explore my repos!
+
+</div>
